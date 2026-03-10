@@ -1,0 +1,101 @@
+**********************
+PowerShell transcript start
+Start time: 20260304142624
+Username: AzureAD\LeighMcDonald
+RunAs User: AzureAD\LeighMcDonald
+Configuration Name: 
+Machine: LC-LT134 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll -NoProfile -ExecutionPolicy Bypass -Command Import-Module 'c:\Users\LeighMcDonald\.vscode\extensions\ms-vscode.powershell-2025.4.0\modules\PowerShellEditorServices\PowerShellEditorServices.psd1'; Start-EditorServices -HostName 'Visual Studio Code Host' -HostProfileId 'Microsoft.VSCode' -HostVersion '2025.4.0' -BundledModulesPath 'c:\Users\LeighMcDonald\.vscode\extensions\ms-vscode.powershell-2025.4.0\modules' -EnableConsoleRepl -StartupBanner "PowerShell Extension v2025.4.0
+Copyright (c) Microsoft Corporation.
+
+https://aka.ms/vscode-powershell
+Type 'help' to get help.
+" -LogLevel 'Warning' -LogPath 'c:\Users\LeighMcDonald\AppData\Roaming\Code\logs\20260304T132139\window1\exthost\ms-vscode.powershell' -SessionDetailsPath 'c:\Users\LeighMcDonald\AppData\Roaming\Code\User\globalStorage\ms-vscode.powershell\sessions\PSES-VSCode-26404-288446.json' -FeatureFlags @() 
+Process ID: 35188
+PSVersion: 7.5.4
+PSEdition: Core
+GitCommitId: 7.5.4
+OS: Microsoft Windows 10.0.26200
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Get Quarantine policy - script started
+Exchange Online PowerShell found
+Start - Get Quarantine policies
+Get Global Quarantine policy
+   Global quarantine notifications not set to best practices: 1.00:00:00
+
+Get DefaultGlobalTag Quarantine policy
+
+--- DefaultGlobalTag Policy Details ---
+Identity: almcdonald.onmicrosoft.com\DefaultGlobalPolicy
+Name: DefaultGlobalPolicy
+QuarantinePolicyType: GlobalQuarantineTag
+EndUserSpamNotificationFrequency: 1.00:00:00
+ESNEnabled:
+EndUserQuarantinePermissionsValue:
+AdminDisplayName:
+Calculated EndUserQuarantinePermissionsValue: 0
+--- End of DefaultGlobalTag Details ---
+
+Quarantine policy name =  BP - QuarantinePolicy
+Identity =  BP - QuarantinePolicy
+  - PermissionToViewHeader = False
+  - PermissionToDownload = False
+  - PermissionToAllowSender = False
+  - PermissionToBlockSender = True
+  - PermissionToRequestRelease = False
+  - PermissionToRelease = True
+  - PermissionToPreview = True
+  - PermissionToDelete = True
+   End user quarantine permissions not set to best practices value: 23
+   Quarantine notifications set to best practices: True
+
+Quarantine policy name =  DefaultFullAccessPolicy
+Identity =  almcdonald.onmicrosoft.com\DefaultFullAccessPolicy
+  - PermissionToViewHeader = False
+  - PermissionToDownload = True
+  - PermissionToAllowSender = True
+  - PermissionToBlockSender = False
+  - PermissionToRequestRelease = False
+  - PermissionToRelease = True
+  - PermissionToPreview = True
+  - PermissionToDelete = True
+   End user quarantine permissions not set to best practices value: 103
+   Quarantine notifications not set to best practices: False
+
+Quarantine policy name =  AdminOnlyAccessPolicy
+Identity =  almcdonald.onmicrosoft.com\AdminOnlyAccessPolicy
+  - PermissionToViewHeader = False
+  - PermissionToDownload = False
+  - PermissionToAllowSender = False
+  - PermissionToBlockSender = False
+  - PermissionToRequestRelease = False
+  - PermissionToRelease = False
+  - PermissionToPreview = False
+  - PermissionToDelete = False
+   End user quarantine permissions not set to best practices value: 0
+   Quarantine notifications not set to best practices: False
+
+Quarantine policy name =  DefaultFullAccessWithNotificationPolicy
+Identity =  almcdonald.onmicrosoft.com\DefaultFullAccessWithNotificationPolicy
+  - PermissionToViewHeader = False
+  - PermissionToDownload = True
+  - PermissionToAllowSender = True
+  - PermissionToBlockSender = False
+  - PermissionToRequestRelease = False
+  - PermissionToRelease = True
+  - PermissionToPreview = True
+  - PermissionToDelete = True
+   End user quarantine permissions not set to best practices value: 103
+   Quarantine notifications set to best practices: True
+
+Finish - Get Quarantine policy
+Get Quarantine policy - script finished
+**********************
+PowerShell transcript end
+End time: 20260304142625
+**********************
